@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Parrucchieri | Cesano Maderno</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #2c2c2c;
+            --accent: #9b6a4f;
+            --accent-light: #f8f0eb;
+            --white: #FFFFFF;
+            --light: #f8f6fa;
+            --text: #3a3a3a;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 8px rgba(44, 44, 44, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo img { height: 55px; width: auto; }
+        .call-btn {
+            padding: 0.7rem 1.6rem;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--accent-light) 0%, #FFFFFF 100%);
+            padding: 5rem 2rem;
+        }
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .hero-text h1 {
+            font-size: 3.2rem;
+            font-weight: 300;
+            line-height: 1.1;
+        }
+        .hero-text h1 strong { color: var(--accent); font-weight: 700; }
+        .hero-subtitle { font-size: 1.3rem; color: var(--accent); margin: 1rem 0; }
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+        .info {
+            padding: 6rem 2rem;
+            background: white;
+        }
+        .info-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .btn {
+            padding: 1rem 2.2rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary {
+            background-color: var(--accent);
+            color: white;
+        }
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 65px;
+            height: 65px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            box-shadow: 0 10px 30px rgba(155,106,79,0.4);
+            text-decoration: none;
+            z-index: 100;
+        }
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.95rem;
+        }
+        @media (max-width: 768px) {
+            .hero-content { grid-template-columns: 1fr; }
+            .hero-image img { height: 320px; object-fit: cover; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://i.imgur.com/C4WHqXY.png" alt="HR Parrucchieri">
+            </div>
+            <a href="tel:+393517569201" class="call-btn">Chiama Ora</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p style="color:#9b6a4f; font-weight:600; letter-spacing:1px;">HEALTH &amp; BEAUTY</p>
+                <h1><strong>HR Parrucchieri</strong></h1>
+                <p class="hero-subtitle">Dove l’arte si mischia alla passione</p>
+                <p>Esperti nel colore e nella cura del capello.<br>Via San Carlo 6, Cesano Maderno (MB) 20811</p>
+                <a href="tel:+393517569201" class="btn btn-primary">Chiama Ora</a>
+                <a href="https://www.instagram.com/hr_parrucchieri/" target="_blank" class="btn" style="border:2px solid #9b6a4f; color:#9b6a4f; margin-left:15px;">Instagram</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.imgur.com/thvoyT2.png" alt="HR Parrucchieri">
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="info-container">
+            <div>
+                <h2>Benvenuto in <strong>HR Parrucchieri</strong></h2>
+                <p>📍 Via San Carlo 6, Cesano Maderno 20811</p>
+                <p>📱 <strong>351 756 9201</strong></p>
+            </div>
+            <div>
+                <a href="https://wa.me/393517569201?text=Ciao%20HR%20Parrucchieri%2C%20vorrei%20un%20appuntamento" class="btn btn-primary">Scrivi su WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/393517569201?text=Ciao%20HR%20Parrucchieri" class="whatsapp-bubble" title="WhatsApp">💬</a>
+
+    <footer>
+        <p>&copy; 2026 HR Parrucchieri. Tutti i diritti riservati. | Via San Carlo 6, Cesano Maderno</p>
+    </footer>
+
+</body>
+</html>
